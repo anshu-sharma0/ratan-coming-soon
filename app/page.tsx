@@ -65,11 +65,11 @@ export default function ComingSoonClient() {
                         priority
                     />
                 </div>
-                <div className="leading-tight">
-                    <p className="text-[10px] uppercase tracking-[0.45em] text-amber-700/80">
+                <div className="leading-tight space-y-1">
+                    {/* <p className="text-[10px] uppercase tracking-[0.45em] text-amber-700/80">
                         Coming Soon
-                    </p>
-                    <p className="text-sm text-stone-800">{businessData.brand.name}</p>
+                    </p> */}
+                    <p className="text-md font-bold text-stone-800">{businessData.brand.name}</p>
                 </div>
             </div>
 
@@ -92,11 +92,11 @@ export default function ComingSoonClient() {
                                     priority
                                 />
                             </div>
-                            <div className="leading-tight">
+                            <div className="leading-tight space-y-1">
                                 <p className="text-[10px] uppercase tracking-[0.45em] text-amber-700/80">
                                     Coming Soon
                                 </p>
-                                <p className="text-sm text-stone-800">{businessData.brand.name}</p>
+                                <p className="text-md font-bold text-stone-800">{businessData.brand.name}</p>
                             </div>
                         </div>
                         <div className="max-w-5xl space-y-5">
