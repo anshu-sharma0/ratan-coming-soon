@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://ratanjewellers.in
+
+# Sitemaps
+Sitemap: https://ratanjewellers.in/sitemap.xml
