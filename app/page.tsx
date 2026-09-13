@@ -10,6 +10,8 @@ import {
 } from "react-icons/fa6";
 import { businessData } from "@/public/businessData";
 
+import DeveloperCredit from "@/app/components/DeveloperCredit";
+
 const socialItems = [
     { label: "Instagram", icon: FaInstagram, href: businessData.social.instagram },
     { label: "Facebook", icon: FaFacebookF, href: businessData.social.facebook },
@@ -37,8 +39,8 @@ export default function ComingSoonClient() {
     )}%20I%20would%20like%20to%20know%20more%20about%20the%20coming%20soon%20launch.`;
 
     return (
-        <main className="relative min-h-screen overflow-hidden bg-[#faf7f0] text-stone-900">
-            <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+        <main className="relative min-h-screen flex flex-col justify-between overflow-x-hidden bg-[#faf7f0] text-stone-900">
+            <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
                 <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(255,222,165,0.38),_transparent_26%),radial-gradient(circle_at_80%_20%,_rgba(119,90,25,0.14),_transparent_24%),radial-gradient(circle_at_50%_110%,_rgba(255,255,255,0.84),_transparent_32%)]" />
                 <motion.div
                     className="absolute -top-24 left-1/2 h-72 w-72 -translate-x-1/2 rounded-full bg-amber-300/30 blur-3xl"
@@ -73,7 +75,7 @@ export default function ComingSoonClient() {
                 </div>
             </div>
 
-            <section className="relative z-10 mx-auto flex min-h-screen w-full max-w-7xl items-center mt-8 md:mt-0 px-5 pt-16 pb-8 sm:px-8 sm:pt-8 lg:px-12">
+            <section className="relative z-10 mx-auto flex-1 flex w-full max-w-7xl items-center mt-8 md:mt-0 px-5 pt-16 pb-8 sm:px-8 sm:pt-8 lg:px-12">
                 <motion.div
                     className="grid w-full grid-cols-1 items-center gap-10 lg:grid-cols-[1.15fr_0.85fr]"
                     variants={containerVariants}
@@ -175,6 +177,7 @@ export default function ComingSoonClient() {
                     </motion.div>
                 </motion.div>
             </section>
+            <DeveloperCredit />
         </main>
     );
 }
